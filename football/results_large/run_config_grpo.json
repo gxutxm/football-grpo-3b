@@ -1,0 +1,11 @@
+{
+  "model_repo": "vishal042002/Qwen2.5-3B-GRPO",
+  "adapter": null,
+  "system_prompt": "You are a careful football data analyst. Use only the numbers in the table. Solve the problem step by step. On the last line, write exactly: Final answer: <player name or number>",
+  "gen_settings": {
+    "do_sample": false,
+    "max_new_tokens": 1024
+  },
+  "n_questions": 300,
+  "first_started_utc": "2026-12-12T02:50:01.595684+00:00"
+}

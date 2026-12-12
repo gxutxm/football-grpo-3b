@@ -1,0 +1,12 @@
+# Evaluation, analysis and demo (Mac or any machine). Versions used: torch 2.15.0, transformers 5.26.0
+torch
+transformers>=5.0
+accelerate
+peft
+datasets
+pandas
+numpy
+scipy
+matplotlib
+streamlit
+# Training runs in Colab; its notebook installs unsloth, trl==0.22.2 and vllm itself.

@@ -1,0 +1,7 @@
+id,base_correct,grpo_correct,base_tokens,grpo_tokens
+budget_1,False,True,598,700
+combine_1,True,True,768,368
+compare_avg_1,True,True,239,221
+filter_rank_1,True,True,23,23
+rate_rank_1,True,True,544,296
+trend_1,False,True,405,869

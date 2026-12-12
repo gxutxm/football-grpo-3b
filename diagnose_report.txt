@@ -1,0 +1,648 @@
+==========================================================================================
+Premier-League (2018, 2019): 19 club files, league file: ['whole-2018,2019.csv']
+   expected minutes per club for a full season: about 37,620
+   Arsenal            rows  36  minutes  57,273   <-- OUTSIDE 85-115%
+   Bournemouth        rows  33  minutes  42,540
+   Brighton           rows  33  minutes  45,049   <-- OUTSIDE 85-115%
+   Burnley            rows  29  minutes  40,589
+   Cardiff            rows  31  minutes  39,567
+   Chelsea            rows  33  minutes  63,360   <-- OUTSIDE 85-115%
+   Crystal            rows  36  minutes  44,530   <-- OUTSIDE 85-115%
+   Everton            rows  29  minutes  41,783
+   Fulham             rows  32  minutes  41,539
+   Huddersfield       rows  32  minutes  39,392
+   Leicester          rows  32  minutes  43,335   <-- OUTSIDE 85-115%
+   Liverpool          rows  33  minutes  52,459   <-- OUTSIDE 85-115%
+   Manchester         rows  30  minutes  52,677   <-- OUTSIDE 85-115%
+   Newcastle          rows  32  minutes  41,851
+   Southampton        rows  34  minutes  43,494   <-- OUTSIDE 85-115%
+   Tottenham          rows  32  minutes  57,971   <-- OUTSIDE 85-115%
+   Watford            rows  28  minutes  45,977   <-- OUTSIDE 85-115%
+   West               rows  31  minutes  42,517
+   Wolverhampton      rows  30  minutes  46,128   <-- OUTSIDE 85-115%
+   club files total: rows 606, minutes 882,031
+   league file: rows 606, minutes 882,031, columns 37, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+Premier-League (2019, 2020): 19 club files, league file: ['whole-2019,2020.csv']
+   expected minutes per club for a full season: about 37,620
+   Arsenal            rows  38  minutes  53,923   <-- OUTSIDE 85-115%
+   Aston              rows  35  minutes  45,503   <-- OUTSIDE 85-115%
+   Bournemouth        rows  36  minutes  41,756
+   Brighton           rows  43  minutes  40,473
+   Burnley            rows  34  minutes  40,590
+   Chelsea            rows  35  minutes  54,754   <-- OUTSIDE 85-115%
+   Crystal            rows  32  minutes  39,829
+   Everton            rows  32  minutes  42,830
+   Leicester          rows  30  minutes  48,140   <-- OUTSIDE 85-115%
+   Liverpool          rows  51  minutes  55,755   <-- OUTSIDE 85-115%
+   Manchester         rows  41  minutes  61,365   <-- OUTSIDE 85-115%
+   Newcastle          rows  35  minutes  45,152   <-- OUTSIDE 85-115%
+   Norwich            rows  33  minutes  43,081
+   Sheffield          rows  31  minutes  43,843   <-- OUTSIDE 85-115%
+   Southampton        rows  32  minutes  43,394   <-- OUTSIDE 85-115%
+   Tottenham          rows  35  minutes  52,039   <-- OUTSIDE 85-115%
+   Watford            rows  43  minutes  42,818
+   West               rows  37  minutes  41,556
+   Wolverhampton      rows  38  minutes  52,777   <-- OUTSIDE 85-115%
+   club files total: rows 691, minutes 889,578
+   league file: rows 691, minutes 889,578, columns 37, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+Premier-League (2020, 2021): 18 club files, league file: ['whole-2020,2021.csv']
+   expected minutes per club for a full season: about 37,620
+   Arsenal            rows  41  minutes  57,879   <-- OUTSIDE 85-115%
+   Aston              rows  54  minutes  41,492
+   Brighton           rows  43  minutes  43,846   <-- OUTSIDE 85-115%
+   Burnley            rows  31  minutes  43,890   <-- OUTSIDE 85-115%
+   Chelsea            rows  32  minutes  58,300   <-- OUTSIDE 85-115%
+   Crystal            rows  35  minutes  39,574
+   Everton            rows  40  minutes  46,180   <-- OUTSIDE 85-115%
+   Fulham             rows  34  minutes  42,821
+   Leeds              rows  35  minutes  39,554
+   Leicester          rows  38  minutes  52,470   <-- OUTSIDE 85-115%
+   Liverpool          rows  42  minutes  52,800   <-- OUTSIDE 85-115%
+   Manchester         rows  36  minutes  60,966   <-- OUTSIDE 85-115%
+   Newcastle          rows  31  minutes  42,800
+   Sheffield          rows  36  minutes  42,406
+   Southampton        rows  33  minutes  43,385   <-- OUTSIDE 85-115%
+   Tottenham          rows  37  minutes  55,094   <-- OUTSIDE 85-115%
+   West               rows  41  minutes  40,701
+   Wolverhampton      rows  36  minutes  41,579
+   club files total: rows 675, minutes 845,737
+   league file: rows 675, minutes 845,737, columns 37, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+Premier-League (2021, 2022): 19 club files, league file: ['whole-2021,2022.csv']
+   expected minutes per club for a full season: about 37,620
+   Arsenal            rows  41  minutes  44,314   <-- OUTSIDE 85-115%
+   Aston              rows  44  minutes  40,545
+   Brentford          rows  37  minutes  43,442   <-- OUTSIDE 85-115%
+   Brighton           rows  39  minutes  42,862
+   Burnley            rows  33  minutes  41,578
+   Chelsea            rows  39  minutes  61,994   <-- OUTSIDE 85-115%
+   Crystal            rows  31  minutes  43,506   <-- OUTSIDE 85-115%
+   Everton            rows  41  minutes  43,734   <-- OUTSIDE 85-115%
+   Leeds              rows  33  minutes  41,748
+   Leicester          rows  39  minutes  57,368   <-- OUTSIDE 85-115%
+   Liverpool          rows  45  minutes  63,016   <-- OUTSIDE 85-115%
+   Manchester         rows  41  minutes  48,731   <-- OUTSIDE 85-115%
+   Newcastle          rows  34  minutes  39,510
+   Norwich            rows  34  minutes  42,499
+   Southampton        rows  32  minutes  45,383   <-- OUTSIDE 85-115%
+   Tottenham          rows  42  minutes  51,026   <-- OUTSIDE 85-115%
+   Watford            rows  41  minutes  40,553
+   West               rows  36  minutes  56,280   <-- OUTSIDE 85-115%
+   Wolverhampton      rows  36  minutes  41,826
+   club files total: rows 718, minutes 889,915
+   league file: rows 718, minutes 889,915, columns 33, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+Premier-League (2022, 2023): 19 club files, league file: ['whole-2022,2023.csv']
+   expected minutes per club for a full season: about 37,620
+   Arsenal            rows  40  minutes  48,840   <-- OUTSIDE 85-115%
+   Aston              rows  39  minutes  40,555
+   Bournemouth        rows  46  minutes  41,910
+   Brentford          rows  34  minutes  40,919
+   Brighton           rows  38  minutes  45,870   <-- OUTSIDE 85-115%
+   Chelsea            rows  41  minutes  49,365   <-- OUTSIDE 85-115%
+   Crystal            rows  37  minutes  40,800
+   Everton            rows  39  minutes  40,546
+   Fulham             rows  45  minutes  43,439   <-- OUTSIDE 85-115%
+   Leeds              rows  42  minutes  43,512   <-- OUTSIDE 85-115%
+   Leicester          rows  35  minutes  44,855   <-- OUTSIDE 85-115%
+   Liverpool          rows  39  minutes  51,776   <-- OUTSIDE 85-115%
+   Manchester         rows  40  minutes  61,632   <-- OUTSIDE 85-115%
+   Newcastle          rows  33  minutes  45,792   <-- OUTSIDE 85-115%
+   Nottingham         rows  45  minutes  44,864   <-- OUTSIDE 85-115%
+   Southampton        rows  43  minutes  46,855   <-- OUTSIDE 85-115%
+   Tottenham          rows  34  minutes  49,450   <-- OUTSIDE 85-115%
+   West               rows  40  minutes  54,450   <-- OUTSIDE 85-115%
+   Wolverhampton      rows  40  minutes  43,714   <-- OUTSIDE 85-115%
+   club files total: rows 750, minutes 879,144
+   league file: rows 750, minutes 879,144, columns 37, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+La-Liga (2018, 2019): 18 club files, league file: ['whole-2018,2019.csv']
+   expected minutes per club for a full season: about 37,620
+   Alaves             rows  31  minutes  39,533
+   Athletic           rows  30  minutes  41,508
+   Atletico           rows  37  minutes  50,647   <-- OUTSIDE 85-115%
+   Barcelona          rows  38  minutes  59,322   <-- OUTSIDE 85-115%
+   Celta              rows  29  minutes  39,462
+   Eibar              rows  28  minutes  39,552
+   Espanyol           rows  30  minutes  43,857   <-- OUTSIDE 85-115%
+   Getafe             rows  28  minutes  43,456   <-- OUTSIDE 85-115%
+   Girona             rows  31  minutes  43,472   <-- OUTSIDE 85-115%
+   Huesca             rows  33  minutes  39,583
+   Leganes            rows  33  minutes  41,499
+   Levante            rows  31  minutes  41,473
+   Rayo               rows  35  minutes  39,450
+   Real               rows  34  minutes  53,778   <-- OUTSIDE 85-115%
+   Sevilla            rows  32  minutes  54,565   <-- OUTSIDE 85-115%
+   Valencia           rows  32  minutes  60,329   <-- OUTSIDE 85-115%
+   Valladolid         rows  37  minutes  41,580
+   Villarreal         rows  30  minutes  53,415   <-- OUTSIDE 85-115%
+   club files total: rows 579, minutes 826,481
+   league file: rows 579, minutes 826,481, columns 37, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+La-Liga (2019, 2020): 17 club files, league file: ['whole-2019,2020.csv']
+   expected minutes per club for a full season: about 37,620
+   Athletic           rows  30  minutes  44,030   <-- OUTSIDE 85-115%
+   Atletico           rows  33  minutes  50,393   <-- OUTSIDE 85-115%
+   Barcelona          rows  43  minutes  50,403   <-- OUTSIDE 85-115%
+   Celta              rows  35  minutes  38,672
+   Eibar              rows  29  minutes  38,607
+   Espanyol           rows  37  minutes  46,256   <-- OUTSIDE 85-115%
+   Getafe             rows  33  minutes  46,426   <-- OUTSIDE 85-115%
+   Granada            rows  30  minutes  43,208
+   Leganes            rows  37  minutes  39,560
+   Levante            rows  32  minutes  38,520
+   Mallorca           rows  35  minutes  38,585
+   Osasuna            rows  35  minutes  39,788
+   Real               rows  36  minutes  38,714
+   Sevilla            rows  35  minutes  51,479   <-- OUTSIDE 85-115%
+   Valencia           rows  33  minutes  49,700   <-- OUTSIDE 85-115%
+   Valladolid         rows  34  minutes  38,610
+   Villarreal         rows  32  minutes  40,593
+   club files total: rows 579, minutes 733,544
+   league file: rows 579, minutes 733,544, columns 37, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+La-Liga (2020, 2021): 18 club files, league file: ['whole-2020,2021.csv']
+   expected minutes per club for a full season: about 37,620
+   Alaves             rows  36  minutes  40,334
+   Athletic           rows  32  minutes  46,449   <-- OUTSIDE 85-115%
+   Atletico           rows  39  minutes  47,482   <-- OUTSIDE 85-115%
+   Barcelona          rows  32  minutes  55,029   <-- OUTSIDE 85-115%
+   Cadiz              rows  42  minutes  40,810
+   Celta              rows  40  minutes  39,531
+   Eibar              rows  34  minutes  40,895
+   Elche              rows  41  minutes  40,425
+   Getafe             rows  34  minutes  39,436
+   Granada            rows  43  minutes  55,001   <-- OUTSIDE 85-115%
+   Huesca             rows  34  minutes  39,924
+   Levante            rows  34  minutes  45,517   <-- OUTSIDE 85-115%
+   Osasuna            rows  36  minutes  41,748
+   Real               rows  32  minutes  42,999
+   Sevilla            rows  38  minutes  54,288   <-- OUTSIDE 85-115%
+   Valencia           rows  35  minutes  41,717
+   Valladolid         rows  41  minutes  42,158
+   Villarreal         rows  36  minutes  57,041   <-- OUTSIDE 85-115%
+   club files total: rows 659, minutes 810,784
+   league file: rows 659, minutes 810,784, columns 33, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+La-Liga (2021, 2022): 18 club files, league file: ['whole-2021,2022.csv']
+   expected minutes per club for a full season: about 37,620
+   Alaves             rows  42  minutes  39,546
+   Athletic           rows  31  minutes  44,846   <-- OUTSIDE 85-115%
+   Atletico           rows  43  minutes  50,293   <-- OUTSIDE 85-115%
+   Barcelona          rows  47  minutes  53,064   <-- OUTSIDE 85-115%
+   Cadiz              rows  37  minutes  42,883
+   Celta              rows  34  minutes  40,881
+   Elche              rows  39  minutes  41,793
+   Espanyol           rows  39  minutes  41,851
+   Getafe             rows  43  minutes  39,394
+   Granada            rows  38  minutes  39,481
+   Levante            rows  42  minutes  39,894
+   Mallorca           rows  41  minutes  42,802
+   Osasuna            rows  32  minutes  40,572
+   Rayo               rows  36  minutes  44,720   <-- OUTSIDE 85-115%
+   Real               rows  38  minutes  50,386   <-- OUTSIDE 85-115%
+   Sevilla            rows  44  minutes  52,332   <-- OUTSIDE 85-115%
+   Valencia           rows  45  minutes  46,030   <-- OUTSIDE 85-115%
+   Villarreal         rows  39  minutes  53,769   <-- OUTSIDE 85-115%
+   club files total: rows 710, minutes 804,537
+   league file: rows 710, minutes 804,537, columns 37, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+La-Liga (2022, 2023): 18 club files, league file: ['whole-2022,2023.csv']
+   expected minutes per club for a full season: about 37,620
+   Almeria            rows  36  minutes  38,546
+   Athletic           rows  31  minutes  44,812   <-- OUTSIDE 85-115%
+   Atletico           rows  39  minutes  48,706   <-- OUTSIDE 85-115%
+   Barcelona          rows  41  minutes  53,023   <-- OUTSIDE 85-115%
+   Cadiz              rows  46  minutes  38,509
+   Celta              rows  36  minutes  40,788
+   Elche              rows  40  minutes  40,234
+   Espanyol           rows  37  minutes  41,669
+   Getafe             rows  34  minutes  40,808
+   Girona             rows  36  minutes  39,913
+   Mallorca           rows  38  minutes  41,805
+   Osasuna            rows  31  minutes  46,657   <-- OUTSIDE 85-115%
+   Rayo               rows  29  minutes  40,747
+   Real               rows  38  minutes  48,742   <-- OUTSIDE 85-115%
+   Sevilla            rows  43  minutes  58,053   <-- OUTSIDE 85-115%
+   Valencia           rows  40  minutes  41,825
+   Valladolid         rows  41  minutes  40,475
+   Villarreal         rows  42  minutes  49,724   <-- OUTSIDE 85-115%
+   club files total: rows 678, minutes 795,036
+   league file: rows 678, minutes 795,036, columns 33, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+Serie-A (2018, 2019): 20 club files, league file: ['whole-2018,2019.csv']
+   expected minutes per club for a full season: about 37,620
+   Atalanta           rows  35  minutes  42,552
+   Bologna            rows  33  minutes  40,504
+   Cagliari           rows  39  minutes  40,517
+   Chievo             rows  42  minutes  39,411
+   Empoli             rows  42  minutes  38,588
+   Fiorentina         rows  36  minutes  41,468
+   Frosinone          rows  41  minutes  38,520
+   Genoa              rows  39  minutes  39,614
+   Internazionale     rows  35  minutes  49,823   <-- OUTSIDE 85-115%
+   Juventus           rows  36  minutes  50,344   <-- OUTSIDE 85-115%
+   Lazio              rows  42  minutes  50,637   <-- OUTSIDE 85-115%
+   Milan              rows  36  minutes  48,769   <-- OUTSIDE 85-115%
+   Napoli             rows  31  minutes  51,368   <-- OUTSIDE 85-115%
+   Parma              rows  42  minutes  38,550
+   Roma               rows  35  minutes  47,818   <-- OUTSIDE 85-115%
+   SPAL               rows  42  minutes  39,541
+   Sampdoria          rows  35  minutes  40,870
+   Sassuolo           rows  34  minutes  40,435
+   Torino             rows  33  minutes  40,544
+   Udinese            rows  42  minutes  38,898
+   club files total: rows 750, minutes 858,771
+   league file: rows 750, minutes 858,771, columns 37, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+Serie-A (2019, 2020): 20 club files, league file: ['whole-2019,2020.csv']
+   expected minutes per club for a full season: about 37,620
+   Atalanta           rows  37  minutes  47,451   <-- OUTSIDE 85-115%
+   Bologna            rows  40  minutes  39,457
+   Brescia            rows  33  minutes  38,730
+   Cagliari           rows  41  minutes  40,393
+   Fiorentina         rows  40  minutes  41,396
+   Genoa              rows  43  minutes  40,769
+   Hellas             rows  40  minutes  38,705
+   Internazionale     rows  34  minutes  53,399   <-- OUTSIDE 85-115%
+   Juventus           rows  38  minutes  51,782   <-- OUTSIDE 85-115%
+   Lazio              rows  33  minutes  46,432   <-- OUTSIDE 85-115%
+   Lecce              rows  47  minutes  39,477
+   Milan              rows  37  minutes  41,762
+   Napoli             rows  33  minutes  50,745   <-- OUTSIDE 85-115%
+   Parma              rows  40  minutes  40,584
+   Roma               rows  36  minutes  48,342   <-- OUTSIDE 85-115%
+   SPAL               rows  42  minutes  40,468
+   Sampdoria          rows  37  minutes  39,431
+   Sassuolo           rows  43  minutes  39,487
+   Torino             rows  36  minutes  40,091
+   Udinese            rows  37  minutes  40,435
+   club files total: rows 767, minutes 859,336
+   league file: rows 767, minutes 859,336, columns 37, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+Serie-A (2020, 2021): 20 club files, league file: ['whole-2020,2021.csv']
+   expected minutes per club for a full season: about 37,620
+   Atalanta           rows  38  minutes  50,286   <-- OUTSIDE 85-115%
+   Benevento          rows  34  minutes  38,536
+   Bologna            rows  44  minutes  39,780
+   Cagliari           rows  41  minutes  40,542
+   Crotone            rows  40  minutes  38,785
+   Fiorentina         rows  41  minutes  41,157
+   Genoa              rows  44  minutes  40,911
+   Hellas             rows  46  minutes  39,929
+   Internazionale     rows  36  minutes  47,786   <-- OUTSIDE 85-115%
+   Juventus           rows  45  minutes  51,964   <-- OUTSIDE 85-115%
+   Lazio              rows  43  minutes  47,491   <-- OUTSIDE 85-115%
+   Milan              rows  42  minutes  49,690   <-- OUTSIDE 85-115%
+   Napoli             rows  32  minutes  50,434   <-- OUTSIDE 85-115%
+   Parma              rows  53  minutes  40,575
+   Roma               rows  45  minutes  52,683   <-- OUTSIDE 85-115%
+   Sampdoria          rows  34  minutes  39,516
+   Sassuolo           rows  38  minutes  38,432
+   Spezia             rows  39  minutes  42,089
+   Torino             rows  40  minutes  41,167
+   Udinese            rows  42  minutes  39,913
+   club files total: rows 817, minutes 871,666
+   league file: rows 817, minutes 871,666, columns 37, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+Serie-A (2021, 2022): 20 club files, league file: ['whole-2021,2022.csv']
+   expected minutes per club for a full season: about 37,620
+   Atalanta           rows  43  minutes  51,441   <-- OUTSIDE 85-115%
+   Bologna            rows  44  minutes  38,399
+   Cagliari           rows  47  minutes  40,554
+   Empoli             rows  40  minutes  40,779
+   Fiorentina         rows  38  minutes  43,617   <-- OUTSIDE 85-115%
+   Genoa              rows  46  minutes  40,819
+   Hellas             rows  43  minutes  39,473
+   Internazionale     rows  36  minutes  52,415   <-- OUTSIDE 85-115%
+   Juventus           rows  43  minutes  52,129   <-- OUTSIDE 85-115%
+   Lazio              rows  34  minutes  47,774   <-- OUTSIDE 85-115%
+   Milan              rows  37  minutes  47,748   <-- OUTSIDE 85-115%
+   Napoli             rows  37  minutes  46,648   <-- OUTSIDE 85-115%
+   Roma               rows  38  minutes  52,396   <-- OUTSIDE 85-115%
+   Salernitana        rows  51  minutes  39,476
+   Sampdoria          rows  46  minutes  40,546
+   Sassuolo           rows  40  minutes  39,551
+   Spezia             rows  32  minutes  39,504
+   Torino             rows  40  minutes  39,856
+   Udinese            rows  44  minutes  40,832
+   Venezia            rows  51  minutes  40,766
+   club files total: rows 830, minutes 874,723
+   league file: rows 830, minutes 874,723, columns 37, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+Serie-A (2022, 2023): 20 club files, league file: ['whole-2022,2023.csv']
+   expected minutes per club for a full season: about 37,620
+   Atalanta           rows  37  minutes  39,537
+   Bologna            rows  36  minutes  40,513
+   Cremonese          rows  41  minutes  44,104   <-- OUTSIDE 85-115%
+   Empoli             rows  44  minutes  38,811
+   Fiorentina         rows  38  minutes  57,666   <-- OUTSIDE 85-115%
+   Hellas             rows  46  minutes  38,469
+   Internazionale     rows  34  minutes  56,656   <-- OUTSIDE 85-115%
+   Juventus           rows  38  minutes  55,713   <-- OUTSIDE 85-115%
+   Lazio              rows  34  minutes  49,291   <-- OUTSIDE 85-115%
+   Lecce              rows  39  minutes  38,871
+   Milan              rows  36  minutes  51,692   <-- OUTSIDE 85-115%
+   Monza              rows  41  minutes  40,565
+   Napoli             rows  31  minutes  48,799   <-- OUTSIDE 85-115%
+   Roma               rows  45  minutes  55,002   <-- OUTSIDE 85-115%
+   Salernitana        rows  45  minutes  38,588
+   Sampdoria          rows  48  minutes  40,828
+   Sassuolo           rows  35  minutes  38,502
+   Spezia             rows  47  minutes  40,521
+   Torino             rows  38  minutes  41,859
+   Udinese            rows  38  minutes  39,549
+   club files total: rows 791, minutes 895,536
+   league file: rows 791, minutes 895,536, columns 37, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+Bundesliga (2018, 2019): 18 club files, league file: ['whole-2018,2019.csv']
+   expected minutes per club for a full season: about 33,660
+   Augsburg           rows  35  minutes  38,279
+   Bayer              rows  29  minutes  44,539   <-- OUTSIDE 85-115%
+   Bayern             rows  31  minutes  48,711   <-- OUTSIDE 85-115%
+   Dortmund           rows  30  minutes  45,467   <-- OUTSIDE 85-115%
+   Dusseldorf         rows  28  minutes  36,621
+   Eintracht          rows  34  minutes  49,587   <-- OUTSIDE 85-115%
+   Freiburg           rows  31  minutes  35,917
+   Hannover           rows  33  minutes  35,507
+   Hertha             rows  30  minutes  36,885
+   Hoffenheim         rows  35  minutes  41,433   <-- OUTSIDE 85-115%
+   Mainz              rows  30  minutes  35,882
+   Monchengladbach    rows  27  minutes  35,640
+   Nurnberg           rows  28  minutes  36,740
+   RB                 rows  28  minutes  45,855   <-- OUTSIDE 85-115%
+   Schalke            rows  37  minutes  45,761   <-- OUTSIDE 85-115%
+   Stuttgart          rows  28  minutes  34,555
+   Werder             rows  27  minutes  38,850   <-- OUTSIDE 85-115%
+   Wolfsburg          rows  29  minutes  36,630
+   club files total: rows 550, minutes 722,859
+   league file: rows 550, minutes 722,859, columns 37, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+Bundesliga (2019, 2020): 18 club files, league file: ['whole-2019,2020.csv']
+   expected minutes per club for a full season: about 33,660
+   Augsburg           rows  35  minutes  34,546
+   Bayer              rows  29  minutes  50,408   <-- OUTSIDE 85-115%
+   Bayern             rows  38  minutes  51,385   <-- OUTSIDE 85-115%
+   Dortmund           rows  37  minutes  45,478   <-- OUTSIDE 85-115%
+   Dusseldorf         rows  34  minutes  38,280
+   Eintracht          rows  33  minutes  48,402   <-- OUTSIDE 85-115%
+   Freiburg           rows  29  minutes  35,966
+   Hertha             rows  40  minutes  37,150
+   Hoffenheim         rows  36  minutes  36,837
+   Koln               rows  34  minutes  35,771
+   Mainz              rows  29  minutes  34,544
+   Monchengladbach    rows  34  minutes  41,522   <-- OUTSIDE 85-115%
+   Paderborn          rows  31  minutes  35,854
+   RB                 rows  35  minutes  46,427   <-- OUTSIDE 85-115%
+   Schalke            rows  33  minutes  37,912
+   Union              rows  31  minutes  37,512
+   Werder             rows  34  minutes  37,601
+   Wolfsburg          rows  37  minutes  45,700   <-- OUTSIDE 85-115%
+   club files total: rows 609, minutes 731,295
+   league file: rows 609, minutes 731,295, columns 37, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+Bundesliga (2020, 2021): 18 club files, league file: ['whole-2020,2021.csv']
+   expected minutes per club for a full season: about 33,660
+   Arminia            rows  31  minutes  34,630
+   Augsburg           rows  29  minutes  35,484
+   Bayer              rows  33  minutes  44,793   <-- OUTSIDE 85-115%
+   Bayern             rows  45  minutes  48,045   <-- OUTSIDE 85-115%
+   Dortmund           rows  31  minutes  50,787   <-- OUTSIDE 85-115%
+   Eintracht          rows  31  minutes  35,630
+   Freiburg           rows  29  minutes  35,640
+   Hertha             rows  38  minutes  34,595
+   Hoffenheim         rows  35  minutes  44,137   <-- OUTSIDE 85-115%
+   Koln               rows  32  minutes  36,945
+   Mainz              rows  35  minutes  35,956
+   Monchengladbach    rows  28  minutes  45,450   <-- OUTSIDE 85-115%
+   RB                 rows  31  minutes  47,850   <-- OUTSIDE 85-115%
+   Schalke            rows  45  minutes  36,603
+   Stuttgart          rows  32  minutes  36,552
+   Union              rows  30  minutes  35,866
+   Werder             rows  31  minutes  38,886   <-- OUTSIDE 85-115%
+   Wolfsburg          rows  30  minutes  37,577
+   club files total: rows 596, minutes 715,426
+   league file: rows 596, minutes 715,426, columns 37, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+Bundesliga (2021, 2022): 18 club files, league file: ['whole-2021,2022.csv']
+   expected minutes per club for a full season: about 33,660
+   Arminia            rows  32  minutes  35,926
+   Augsburg           rows  32  minutes  35,970
+   Bayer              rows  35  minutes  43,498   <-- OUTSIDE 85-115%
+   Bayern             rows  38  minutes  46,486   <-- OUTSIDE 85-115%
+   Bochum             rows  31  minutes  38,500
+   Dortmund           rows  41  minutes  45,410   <-- OUTSIDE 85-115%
+   Eintracht          rows  31  minutes  48,116   <-- OUTSIDE 85-115%
+   Freiburg           rows  31  minutes  40,590   <-- OUTSIDE 85-115%
+   Greuther           rows  32  minutes  34,980
+   Hertha             rows  42  minutes  36,586
+   Hoffenheim         rows  39  minutes  36,960
+   Koln               rows  31  minutes  37,273
+   Mainz              rows  34  minutes  37,118
+   Monchengladbach    rows  29  minutes  36,603
+   RB                 rows  33  minutes  51,734   <-- OUTSIDE 85-115%
+   Stuttgart          rows  39  minutes  35,597
+   Union              rows  39  minutes  44,821   <-- OUTSIDE 85-115%
+   Wolfsburg          rows  35  minutes  40,849   <-- OUTSIDE 85-115%
+   club files total: rows 624, minutes 727,017
+   league file: rows 624, minutes 727,017, columns 37, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+Bundesliga (2022, 2023): 18 club files, league file: ['whole-2022,2023.csv']
+   expected minutes per club for a full season: about 33,660
+   Augsburg           rows  40  minutes  35,456
+   Bayer              rows  34  minutes  48,706   <-- OUTSIDE 85-115%
+   Bayern             rows  35  minutes  48,388   <-- OUTSIDE 85-115%
+   Bochum             rows  31  minutes  36,602
+   Dortmund           rows  34  minutes  45,534   <-- OUTSIDE 85-115%
+   Eintracht          rows  32  minutes  48,423   <-- OUTSIDE 85-115%
+   Freiburg           rows  29  minutes  47,068   <-- OUTSIDE 85-115%
+   Hertha             rows  39  minutes  34,958
+   Hoffenheim         rows  37  minutes  36,809
+   Koln               rows  37  minutes  40,800   <-- OUTSIDE 85-115%
+   Mainz              rows  33  minutes  36,575
+   Monchengladbach    rows  33  minutes  35,589
+   RB                 rows  28  minutes  48,425   <-- OUTSIDE 85-115%
+   Schalke            rows  42  minutes  35,584
+   Stuttgart          rows  37  minutes  38,447
+   Union              rows  35  minutes  47,686   <-- OUTSIDE 85-115%
+   Werder             rows  30  minutes  35,893
+   Wolfsburg          rows  33  minutes  36,630
+   club files total: rows 619, minutes 737,573
+   league file: rows 619, minutes 737,573, columns 37, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+Ligue-1 (2018, 2019): 20 club files, league file: ['whole-2018,2019.csv']
+   expected minutes per club for a full season: about 37,620
+   Amiens             rows  32  minutes  41,405
+   Angers             rows  33  minutes  39,827
+   Bordeaux           rows  35  minutes  47,346   <-- OUTSIDE 85-115%
+   Caen               rows  35  minutes  42,745
+   Dijon              rows  31  minutes  43,337   <-- OUTSIDE 85-115%
+   Guingamp           rows  34  minutes  47,016   <-- OUTSIDE 85-115%
+   Lille              rows  31  minutes  41,423
+   Lyon               rows  29  minutes  52,332   <-- OUTSIDE 85-115%
+   Marseille          rows  31  minutes  45,644   <-- OUTSIDE 85-115%
+   Monaco             rows  51  minutes  49,822   <-- OUTSIDE 85-115%
+   Montpellier        rows  30  minutes  39,413
+   Nantes             rows  36  minutes  44,294   <-- OUTSIDE 85-115%
+   Nice               rows  35  minutes  40,805
+   Nimes              rows  31  minutes  40,744
+   Paris              rows  37  minutes  54,986   <-- OUTSIDE 85-115%
+   Reims              rows  29  minutes  41,153
+   Rennes             rows  37  minutes  56,342   <-- OUTSIDE 85-115%
+   Saint              rows  34  minutes  40,740
+   Strasbourg         rows  31  minutes  45,501   <-- OUTSIDE 85-115%
+   Toulouse           rows  36  minutes  41,702
+   club files total: rows 678, minutes 896,577
+   league file: rows 678, minutes 896,577, columns 37, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+Ligue-1 (2019, 2020): 20 club files, league file: ['whole-2019,2020.csv']
+   expected minutes per club for a full season: about 37,620
+   Amiens             rows  33  minutes  31,786   <-- OUTSIDE 85-115%
+   Angers             rows  30  minutes  31,974   <-- OUTSIDE 85-115%
+   Bordeaux           rows  30  minutes  32,010
+   Brest              rows  27  minutes  32,296
+   Dijon              rows  31  minutes  32,893
+   Lille              rows  29  minutes  39,816
+   Lyon               rows  31  minutes  46,962   <-- OUTSIDE 85-115%
+   Marseille          rows  27  minutes  32,940
+   Metz               rows  31  minutes  29,893   <-- OUTSIDE 85-115%
+   Monaco             rows  38  minutes  32,358
+   Montpellier        rows  30  minutes  32,777
+   Nantes             rows  34  minutes  31,614   <-- OUTSIDE 85-115%
+   Nice               rows  37  minutes  31,481   <-- OUTSIDE 85-115%
+   Nimes              rows  35  minutes  31,808   <-- OUTSIDE 85-115%
+   Paris              rows  35  minutes  48,839   <-- OUTSIDE 85-115%
+   Reims              rows  30  minutes  32,778
+   Rennes             rows  31  minutes  41,097
+   Saint              rows  41  minutes  41,361
+   Strasbourg         rows  30  minutes  31,997
+   Toulouse           rows  33  minutes  30,484   <-- OUTSIDE 85-115%
+   club files total: rows 643, minutes 697,164
+   league file: rows 643, minutes 697,164, columns 37, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+Ligue-1 (2020, 2021): 20 club files, league file: ['whole-2020,2021.csv']
+   expected minutes per club for a full season: about 37,620
+   Angers             rows  37  minutes  41,473
+   Bordeaux           rows  32  minutes  38,470
+   Brest              rows  31  minutes  39,566
+   Dijon              rows  37  minutes  38,486
+   Lens               rows  36  minutes  39,414
+   Lille              rows  32  minutes  48,461   <-- OUTSIDE 85-115%
+   Lorient            rows  33  minutes  39,473
+   Lyon               rows  40  minutes  41,733
+   Marseille          rows  37  minutes  46,281   <-- OUTSIDE 85-115%
+   Metz               rows  34  minutes  40,864
+   Monaco             rows  31  minutes  43,659   <-- OUTSIDE 85-115%
+   Montpellier        rows  31  minutes  42,445
+   Nantes             rows  32  minutes  38,456
+   Nice               rows  40  minutes  45,412   <-- OUTSIDE 85-115%
+   Nimes              rows  35  minutes  38,479
+   Paris              rows  41  minutes  56,660   <-- OUTSIDE 85-115%
+   Reims              rows  33  minutes  38,330
+   Rennes             rows  37  minutes  44,296   <-- OUTSIDE 85-115%
+   Saint              rows  43  minutes  38,506
+   Strasbourg         rows  33  minutes  38,438
+   club files total: rows 705, minutes 838,902
+   league file: rows 705, minutes 838,902, columns 33, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+Ligue-1 (2021, 2022): 20 club files, league file: ['whole-2021,2022.csv']
+   expected minutes per club for a full season: about 37,620
+   Angers             rows  36  minutes  38,494
+   Bordeaux           rows  54  minutes  39,474
+   Brest              rows  29  minutes  40,459
+   Clermont           rows  38  minutes  39,349
+   Lens               rows  35  minutes  40,322
+   Lille              rows  40  minutes  48,358   <-- OUTSIDE 85-115%
+   Lorient            rows  34  minutes  38,519
+   Lyon               rows  38  minutes  47,340   <-- OUTSIDE 85-115%
+   Marseille          rows  39  minutes  55,405   <-- OUTSIDE 85-115%
+   Metz               rows  39  minutes  38,402
+   Monaco             rows  38  minutes  50,410   <-- OUTSIDE 85-115%
+   Montpellier        rows  35  minutes  40,378
+   Nantes             rows  31  minutes  43,435   <-- OUTSIDE 85-115%
+   Nice               rows  33  minutes  42,695
+   Paris              rows  40  minutes  49,764   <-- OUTSIDE 85-115%
+   Reims              rows  41  minutes  40,621
+   Rennes             rows  35  minutes  46,761   <-- OUTSIDE 85-115%
+   Saint              rows  44  minutes  40,370
+   Strasbourg         rows  33  minutes  39,538
+   Troyes             rows  48  minutes  38,538
+   club files total: rows 760, minutes 858,632
+   league file: rows 760, minutes 858,632, columns 37, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0
+==========================================================================================
+Ligue-1 (2022, 2023): 20 club files, league file: ['whole-2022,2023.csv']
+   expected minutes per club for a full season: about 37,620
+   Ajaccio            rows  39  minutes  39,340
+   Angers             rows  40  minutes  40,717
+   Auxerre            rows  40  minutes  40,743
+   Brest              rows  30  minutes  39,559
+   Clermont           rows  33  minutes  38,838
+   Lens               rows  37  minutes  41,741
+   Lille              rows  33  minutes  40,573
+   Lorient            rows  42  minutes  41,207
+   Lyon               rows  34  minutes  42,488
+   Marseille          rows  37  minutes  47,630   <-- OUTSIDE 85-115%
+   Monaco             rows  32  minutes  46,631   <-- OUTSIDE 85-115%
+   Montpellier        rows  37  minutes  38,328
+   Nantes             rows  37  minutes  52,612   <-- OUTSIDE 85-115%
+   Nice               rows  40  minutes  48,724   <-- OUTSIDE 85-115%
+   Paris              rows  37  minutes  49,304   <-- OUTSIDE 85-115%
+   Reims              rows  40  minutes  40,275
+   Rennes             rows  38  minutes  47,817   <-- OUTSIDE 85-115%
+   Strasbourg         rows  35  minutes  38,735
+   Toulouse           rows  36  minutes  43,503   <-- OUTSIDE 85-115%
+   Troyes             rows  39  minutes  38,462
+   club files total: rows 736, minutes 857,227
+   league file: rows 736, minutes 857,227, columns 33, has club column: False
+   players in league file but in NO club file: 0 e.g. []
+   players in club files but not in league file: 0

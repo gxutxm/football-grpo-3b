@@ -1,0 +1,16 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# Large or licensed files: not committed
+data/
+models/
+*.safetensors
+*.bin
+*.zip
+
+# Local scratch
+results_bundle.zip

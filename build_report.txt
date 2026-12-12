@@ -1,0 +1,110 @@
+FILES PER LEAGUE AND SEASON (old dataset)
+  Premier League  2018-19: 19 club files, excluded ['Manchester', 'West']
+  Premier League  2019-20: 19 club files, excluded ['Manchester', 'West']
+  Premier League  2020-21: 18 club files, excluded ['Manchester', 'West']
+  Premier League  2021-22: 19 club files, excluded ['Manchester', 'West']
+  Premier League  2022-23: 19 club files, excluded ['Manchester', 'West']
+  La Liga         2018-19: 18 club files, excluded ['Real']
+  La Liga         2019-20: 17 club files, excluded ['Real']
+  La Liga         2020-21: 18 club files, excluded ['Real']
+  La Liga         2021-22: 18 club files, excluded ['Real']
+  La Liga         2022-23: 18 club files, excluded ['Real']
+  Serie A         2018-19: 20 club files, excluded []
+  Serie A         2019-20: 20 club files, excluded []
+  Serie A         2020-21: 20 club files, excluded []
+  Serie A         2021-22: 20 club files, excluded []
+  Serie A         2022-23: 20 club files, excluded []
+  Bundesliga      2018-19: 18 club files, excluded []
+  Bundesliga      2019-20: 18 club files, excluded []
+  Bundesliga      2020-21: 18 club files, excluded []
+  Bundesliga      2021-22: 18 club files, excluded []
+  Bundesliga      2022-23: 18 club files, excluded []
+  Ligue 1         2018-19: 20 club files, excluded []
+  Ligue 1         2019-20: 20 club files, excluded []
+  Ligue 1         2020-21: 20 club files, excluded []
+  Ligue 1         2021-22: 20 club files, excluded []
+  Ligue 1         2022-23: 20 club files, excluded []
+
+COLUMN LAYOUTS in old club files: 2
+  410 files, 33 columns, e.g. data/last5/Premier-League/(2018, 2019)/Arsenal.csv
+  48 files, 33 columns, e.g. data/last5/Premier-League/(2018, 2019)/Bournemouth.csv
+
+SOURCE COLUMNS USED PER FIELD
+  player          old: ['Player']  2024-25: ['Player']
+  nation          old: ['Nation']  2024-25: ['Nation']
+  pos             old: ['Pos']  2024-25: ['Pos']
+  age             old: ['Age']  2024-25: ['Age']
+  mp              old: ['MP', 'Playing Time_MP']  2024-25: ['MP']
+  starts          old: ['Playing Time.1_Starts', 'Playing Time_Starts']  2024-25: ['Starts']
+  minutes         old: ['Playing Time.1_Min', 'Playing Time.2_Min']  2024-25: ['Min']
+  goals           old: ['Performance_Gls']  2024-25: ['Gls']
+  assists         old: ['Performance.1_Ast']  2024-25: ['Ast']
+  pk_goals        old: ['Performance.4_PK']  2024-25: ['PK']
+  pk_att          old: ['Performance.5_PKatt']  2024-25: ['PKatt']
+  yellow          old: ['Performance.6_CrdY']  2024-25: ['CrdY']
+  red             old: ['Performance.7_CrdR']  2024-25: ['CrdR']
+  xg              old: ['Expected_xG']  2024-25: ['xG']
+  npxg            old: ['Expected.1_npxG']  2024-25: ['npxG']
+  xag             old: ['Expected.2_xAG']  2024-25: ['xAG']
+  prog_carries    old: ['Progression_PrgC']  2024-25: ['PrgC']
+  prog_passes     old: ['Progression.1_PrgP']  2024-25: ['PrgP']
+  prog_received   old: ['Progression.2_PrgR']  2024-25: ['PrgR']
+
+ROWS: 19423 loaded; dropping 0 total rows, 0 without a name, 2670 with 0 minutes
+DUPLICATE player-club-season rows: 2
+ season  league     club            player  minutes  goals
+2018-19 Ligue 1 Toulouse Hakim El Mokeddem    145.0    0.0
+2018-19 Ligue 1 Toulouse Hakim El Mokeddem     25.0    0.0
+
+MISSING VALUES BY SEASON (% of rows)
+         minutes  goals  assists   xg  xag  prog_passes  age
+season                                                      
+2018-19      0.0    0.0      0.0  4.6  4.6          4.6  0.0
+2019-20      0.0    0.0      0.0  4.9  4.9          4.9  0.0
+2020-21      0.0    0.0      0.0  5.2  5.2          5.2  0.0
+2021-22      0.0    0.0      0.0  5.1  5.1          5.1  0.0
+2022-23      0.0    0.0      0.0  3.9  3.9          3.9  0.0
+2024-25      0.0    0.0      0.0  0.0  0.0          0.0  0.3
+
+PER-SEASON TOTALS (a broken or partial season stands out here)
+ season         league  clubs  players  minutes  goals
+2018-19     Bundesliga     18      484 722859.0 1185.0
+2018-19        La Liga     17      474 772703.0 1035.0
+2018-19        Ligue 1     20      576 896552.0 1166.0
+2018-19 Premier League     17      484 786837.0 1070.0
+2018-19        Serie A     20      564 858771.0 1147.0
+2019-20     Bundesliga     18      494 731295.0 1208.0
+2019-20        La Liga     16      460 694830.0  856.0
+2019-20        Ligue 1     20      549 697164.0  939.0
+2019-20 Premier League     17      512 786657.0 1036.0
+2019-20        Serie A     20      593 859336.0 1306.0
+2020-21     Bundesliga     18      515 715426.0 1154.0
+2020-21        La Liga     17      518 767785.0  980.0
+2020-21        Ligue 1     20      594 838902.0 1160.0
+2020-21 Premier League     16      496 744070.0  989.0
+2020-21        Serie A     20      614 871666.0 1321.0
+2021-22     Bundesliga     18      524 727017.0 1162.0
+2021-22        La Liga     17      540 754151.0  937.0
+2021-22        Ligue 1     20      618 858632.0 1198.0
+2021-22 Premier League     17      514 784904.0 1093.0
+2021-22        Serie A     20      636 874723.0 1262.0
+2022-23     Bundesliga     18      519 737573.0 1200.0
+2022-23        La Liga     17      514 746294.0  954.0
+2022-23        Ligue 1     20      597 857227.0 1211.0
+2022-23 Premier League     17      534 763062.0 1030.0
+2022-23        Serie A     20      592 895536.0 1168.0
+2024-25     Bundesliga     18      481 604342.0  934.0
+2024-25        La Liga     20      588 750309.0  969.0
+2024-25        Ligue 1     18      542 603964.0  885.0
+2024-25 Premier League     20      562 750930.0 1082.0
+2024-25        Serie A     20      599 748159.0  933.0
+
+WROTE data/players_clean.csv: 16752 rows, seasons ['2018-19', '2019-20', '2020-21', '2021-22', '2022-23', '2024-25']
+
+SPOT-CHECK THESE 5 ROWS AGAINST FBREF
+ season         league       club             player  minutes  goals  assists  xg
+2020-21 Premier League    Everton Jarrad Branthwaite     23.0    0.0      0.0 NaN
+2021-22     Bundesliga RB Leipzig      Brian Brobbey    262.0    0.0      2.0 0.7
+2021-22        Ligue 1   Clermont        Alidu Seidu   1590.0    0.0      0.0 0.5
+2020-21        Serie A      Milan  Alessio Romagnoli   2636.0    1.0      1.0 2.8
+2020-21        La Liga     Getafe      Damián Suárez   2434.0    1.0      0.0 0.3

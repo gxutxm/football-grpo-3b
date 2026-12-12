@@ -1,0 +1,17 @@
+{
+  "model_name": "grpo",
+  "model_repo": "vishal042002/Qwen2.5-3B-GRPO",
+  "model_commit": null,
+  "system_prompt": "You are a careful math assistant. Solve the problem step by step. On the last line, write exactly: Final answer: <number>",
+  "gen_settings": {
+    "do_sample": false,
+    "max_new_tokens": 512
+  },
+  "dtype": "float16",
+  "indices": "0-1318",
+  "device": "mps",
+  "torch": "2.15.0",
+  "transformers": "5.26.0",
+  "machine": "macOS-26.6.2-arm64-arm-64bit",
+  "first_started_utc": "2026-12-07T05:51:39.711189+00:00"
+}
